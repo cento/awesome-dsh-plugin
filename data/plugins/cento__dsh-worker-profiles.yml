@@ -1,0 +1,7 @@
+url: https://github.com/cento/dsh-worker-profiles
+name: cento/dsh-worker-profiles
+category: workflow
+description:
+  en: 'Global library of specialized worker teams for DSH: role-based delegation via role_run, templates, AI profile generation, and draft role testing.'
+  zh: 'DSH 全局专业 Worker 团队配置库：通过 role_run 按角色委派、提供模板、AI 根据描述生成配置及草稿测试。'
+icon: https://raw.githubusercontent.com/cento/dsh-worker-profiles/main/docs/icon.png
